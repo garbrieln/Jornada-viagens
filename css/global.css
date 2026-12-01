@@ -48,9 +48,13 @@ section {
   margin: 0 auto 88px;
 }
 
-section.hero{
+section.hero {
   width: 100%;
   margin: 0;
+}
+.section-title {
+  width: 280px;
+  margin: 0 auto 32px;
 }
 .section-title h2 {
   font-size: 28px;
@@ -68,7 +72,7 @@ section.hero{
 }
 
 .button {
-  width: 180px;
+  min-width: 280px;
   height: 64px;
   color: var(--text-secundary-color);
   font-weight: var(--title-weight);
@@ -78,12 +82,17 @@ section.hero{
   display: inline-block;
   text-decoration: none;
   line-height: 64px;
+  text-align: center;
 }
 
 @media screen and (min-width: 768px) {
   section {
     width: 648px;
     margin: 0 auto;
+  }
+  .section-title {
+    width: 100%;
+    margin: 0 auto 32px;
   }
   .section-title h2 {
     font-size: 32px;
@@ -100,7 +109,7 @@ section.hero{
 }
 
 @media screen and (min-width: 1440px) {
-    section {
+  section {
     width: 1200px;
   }
 }
